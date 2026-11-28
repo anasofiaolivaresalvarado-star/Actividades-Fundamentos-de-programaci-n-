@@ -1,0 +1,30 @@
+Registro del día: 27/11/2026
+-----------------------------------
+
+Fecha: 27/11/2026
+Producto: Cuaderno
+Precio: $35.00
+Cantidad: 2
+Subtotal: $70.00
+-----------------------------------
+
+Fecha: 12/07/2026
+Producto: sharpie
+Precio: $23.00
+Cantidad: 4
+Subtotal: $92.00
+-----------------------------------
+
+Fecha: 12/07/2026
+Producto: cartulina
+Precio: $12345.00
+Cantidad: 3
+Subtotal: $37035.00
+-----------------------------------
+
+Fecha: 12/03/2026
+Producto: papel carton
+Precio: $43.00
+Cantidad: 2
+Subtotal: $86.00
+-----------------------------------
